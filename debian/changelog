@@ -1,3 +1,12 @@
+python-httplib2 (0.22.0-1+deb13u1) trixie-security; urgency=medium
+
+  * CVE-2026-59939: The httplib2 HTTP client library performs unbounded
+    decompression of HTTP response bodies encoded with Content-Encoding:
+    gzip or deflate. This is a classic decompression bomb (zip bomb)
+    attack against the HTTP client.
+
+ -- Emmanuel Arias <eamanu@debian.org>  Wed, 15 Jul 2026 17:00:32 -0300
+
 python-httplib2 (0.22.0-1) unstable; urgency=medium
 
   * Team upload.
